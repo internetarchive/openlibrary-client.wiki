@@ -34,19 +34,3 @@ Fetches an OpenLibrary Work Object via the book's olid.
 >>> work = ol.Work.get(u'OL12938932W')
 >>> editions = work.editions
 ```
-
-## 4. Search for a work via Author or Title
-
-Get the *closest* matching result in OpenLibrary based on a title and author.
-
-```python
->>> from olclient.openlibrary import OpenLibrary
->>> ol = OpenLibrary()
->>> ol.get_book_by_metadata(title=u'The Autobiography of Benjamin Franklin')
-```
-or
-```python
->>> from olclient.openlibrary import OpenLibrary
->>> ol = OpenLibrary()
->>> ol.get_book_by_metadata(author=u'Dan Brown')
-```
